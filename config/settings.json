@@ -1,0 +1,37 @@
+{
+  "batchTimes": ["14:00", "19:00", "00:00"],
+  "scoreThreshold": 70,
+  "zThreshold": 3.0,
+  "windowSec": 10,
+  "baselineSec": 300,
+  "minMsgForTrigger": 4,
+  "cooldownSec": 300,
+  "maxClipsPerBatch": 10,
+  "clipPadSec": 10,
+  "clipMaxSec": 59,
+  "approvalRequiredForUnknown": true,
+  "platforms": {
+    "youtube": true,
+    "tiktok": false,
+    "instagram": false
+  },
+  "trendModes": ["beyinbiyak", "altyazi-vurus", "kayip-kamera", "derin-ses", "meme-kesme", "zoom-punch", "flash-kesim", "vhs-kayit"],
+  "maxConcurrentYtPolls": 5,
+  "ytPollIntervalSec": 15,
+  "watchdogIntervalMin": 5,
+  "keepClipsHours": 72,
+  "dailyUploadLimit": 20,
+  "trOnly": true,
+  "trChannels": ["elraenn", "wtcn", "jahrein", "kendinemuzisyen", "berkcanguven", "sasatikk", "pqueen"],
+  "ytSourceChannels": ["elraenn", "erayozkenar", "KaiCenatLive", "IShowSpeed"],
+  "ytDaily": { "enabled": true, "time": "09:30", "count": 5, "lenSec": 45, "windowSec": 480, "mix": true, "channelsPerRun": 2 },
+  "camLayouts": {
+    "elraenn": { "x": 0.72, "y": 0.094, "w": 0.268, "h": 0.293, "subtitles": "speech", "lang": "tr" },
+    "ishowspeed": { "x": 0.012, "y": 0.385, "w": 0.195, "h": 0.245, "side": "left", "subtitles": "speech", "lang": "en" },
+    "eray": { "x": 0.762, "y": 0.082, "w": 0.238, "h": 0.232, "subtitles": "speech", "lang": "tr" },
+    "kaicenat": { "x": 0.004, "y": 0.338, "w": 0.222, "h": 0.196, "side": "left", "subtitles": "speech", "lang": "en" }
+  },
+  "candidateTtlMin": 120,
+  "candidateExpireMin": 360,
+  "quickBatchMax": 3
+}

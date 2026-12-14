@@ -1,0 +1,19 @@
+{
+  "name": "clipforge",
+  "version": "1.0.0",
+  "description": "Zero-dependency local-first clip factory: watches live streams 24/7, detects chat-velocity spikes, cuts + edits vertical shorts, QA-checks and publishes with a copyright permission gate",
+  "main": "bin/daemon.js",
+  "scripts": {
+    "daemon": "node bin/daemon.js",
+    "batch": "node bin/batch.js",
+    "panel": "node bin/panel.js",
+    "discover": "node bin/discover.js",
+    "feedback": "node bin/feedback.js",
+    "schedule": "node bin/schedule.js",
+    "selftest": "node test/selftest.js"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "license": "MIT"
+}
